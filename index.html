@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile</title>
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.1.2/css/all.css">
+  <link rel="stylesheet" href="/profile/style.css">
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1 aria-label="Name">Olger Cascante Arguedas</h1>
+      <h2 aria-label="Job Title">Programmer 💻</h2>
+    </header>
+    <section class="card" aria-labelledby="about-heading">
+      <div class="profile">
+        <figure>
+          <img class="avatar" src="/profile/images/860A79FC-F642-460C-98F9-AA92079D0A4B.jpeg"  width="100px"  alt="Portrait of Your Name" />
+          <figcaption class="sr-only">Profile photo</figcaption>
+        </figure>
+        <div>
+          <h3 id="about-heading" style="margin:0 0 6px 0;">About me</h3>
+          <p class="description">
+            Soy ingeniero electromecánico con una sólida formación técnica y un marcado interés en seguir creciendo profesionalmente.
+            Me encuentro en una etapa de evolución en mi carrera, con gran motivación por aprender e incursionar en el sector tecnológico.
+            Busco adquirir nuevas competencias que me permitan ampliar mi perfil profesional, integrando mis conocimientos en ingeniería con herramientas y soluciones tecnológicas innovadoras.
+          </p>
+          <div class="actions">
+            <button class="btn" type="button" onclick="window.location.href='mailto:olgerca100@gmail.com'"
+              aria-label="Contact me by email">Contact me</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <nav class="card social" aria-label="Social links">
+      <h3 style="margin-top:0">Find me online</h3>
+      <ul>
+        <li><a href="https://github.com/OlgerCascanteArguedas" target="_blank" >GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/olgercascantearguedas" target="_blank" >LinkedIn</a>
+      </ul>
+    </nav>
+    <footer>
+      © <span id="year"></span> 2025 Olger Cascante
+    </footer>
+  </div>
+</body>
+</html>
